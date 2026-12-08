@@ -1,0 +1,14 @@
+{
+  "classes": [
+    "Alluvial Soil",
+    "Black Soil",
+    "Clay Soil",
+    "Laterite Soil",
+    "Loamy Soil",
+    "Peat Soil",
+    "Red Soil",
+    "Sandy Soil"
+  ],
+  "val_accuracy": 75.0,
+  "total_images": 121
+}
