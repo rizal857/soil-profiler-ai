@@ -9,6 +9,6 @@
     "Red Soil",
     "Sandy Soil"
   ],
-  "val_accuracy": 84.8,
-  "total_images": 1742
+  "val_accuracy": 88.6,
+  "total_images": 2060
 }
